@@ -43,9 +43,8 @@ window.ROE = {
 
   // Small facts under the title. The number of sections is added automatically.
   stats: [
-    { value: "3s", label: "reaction rule" },
-    { value: "3 min", label: "clip evidence" },
-    { value: "30 min", label: "stay after a scene" },
+    { value: "3 Minute", label: "Clip Evidence" },
+    { value: "30 Minute", label: "Stay Outside Rule After Shooting Scenes" },
   ],
 
   // ----- Bottom of the page -----
