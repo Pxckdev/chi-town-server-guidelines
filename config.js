@@ -28,17 +28,17 @@
 window.ROE = {
   // ----- Background -----
   // The banner, blurred so you can't really tell what it is. Leave "" for plain black.
-  backgroundImage: "banner.jpg",
+  backgroundImage: "banner.png",
   backgroundVideo: "",      // or put an .mp4 here (next to index.html) to use a video instead
   backgroundBlur: 22,       // how blurry: 0 = sharp, 20 = soft, 40 = very blurry
   backgroundDarkness: 0.6,  // how dark: 0 = full brightness, 0.6 = dim, 0.9 = almost black
   snow: true,               // slow falling snow: true or false
 
   // ----- Top of the page -----
-  pageTitle: "Chicago Roleplay | Server Guidelines",
-  kicker: "CHICAGO ROLEPLAY · SEASON 1",
+  pageTitle: "Chi-Town Roleplay | Server Guidelines",
+  kicker: "Chi-Town Roleplay",
   title: "Server Guidelines",
-  tagline: "New Generation",
+  tagline: "CT:RP",
   subtitle: "Every player is expected to know these rules. \"I didn't know\" won't be accepted.",
 
   // Small facts under the title. The number of sections is added automatically.
@@ -48,7 +48,7 @@ window.ROE = {
   ],
 
   // ----- Bottom of the page -----
-  footerNote: "Chicago Roleplay · New Generation · Season 1",
+  footerNote: "Chi-Town Roleplay",
   footerLinks: [
     { label: "Faction ROE", url: "https://pxckdev.github.io/chicago-faction-roe/" },
   ],
